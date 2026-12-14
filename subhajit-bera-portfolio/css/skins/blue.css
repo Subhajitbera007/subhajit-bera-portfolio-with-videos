@@ -1,0 +1,61 @@
+/* =================================================================== */
+/* BLUE & PURPLE ACCENT THEME (#3b82f6 -> #8b5cf6)
+====================================================================== */
+.nav-container > div > ul li.active a,
+.nav-container > div > ul li:hover a,
+.btn.btn-secondary,
+.page-title h2 span,
+.back-mobile,
+.project-info-container .projects-info h3,
+.main-text h1 span,
+.contact-container .contact .rightside h6 i,
+.page-title h2 span:nth-child(2),
+.skill-title,
+.custom-list h6 i,
+.contact-container ul.social-intro li a,
+.navigation li a i,
+.resume-items .item .card-header .year i.fa-caret-right {
+	color: #3b82f6;
+}
+
+.navigation li > div a span:after,
+.nav-container > div > ul li:not(:last-child):hover:after,
+body.dark .nav-container > div > ul li:not(:last-child):hover:after,
+.nav-container > div > ul li.active:not(:last-child):after,
+body.dark .nav-container > div > ul li.active:not(:last-child):after,
+.contact-container ul.social-intro li a:hover,
+#progress-line-container,
+.ah-headline.clip .ah-words-wrapper::after,
+.btn-secondary:not(:disabled):not(.disabled).active,
+.btn-secondary:not(:disabled):not(.disabled):active,
+.btn.btn-secondary:before,
+.resume-items .item-label,
+.btn,
+.back-mobile,
+.page-title .title-head-subtitle:before,
+.page-title .title-head-subtitle:after {
+	background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+}
+
+.contact-container ul.social-intro li a,
+.btn.btn-secondary,
+.btn.btn-secondary:focus {
+	border: 1px solid #3b82f6;
+}
+
+.resume-items .item:before {
+	border-left: 2px solid rgba(59, 130, 246, 0.45);
+}
+
+.resume-items .item .bullet {
+	border: 2px solid #8b5cf6;
+}
+
+.personal-info .image-container:before {
+	border: 5px solid #3b82f6;
+}
+
+.btn-secondary:not(:disabled):not(.disabled).active,
+.btn-secondary:not(:disabled):not(.disabled):active {
+	border-color: #3b82f6;
+}
